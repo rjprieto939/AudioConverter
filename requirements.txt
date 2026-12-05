@@ -1,0 +1,4 @@
+yt-dlp>=2026.11.23
+customtkinter>=5.2.2
+imageio-ffmpeg>=0.6.0
+pyinstaller>=6.11.0
